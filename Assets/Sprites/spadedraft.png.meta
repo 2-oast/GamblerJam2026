@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: c881b68f65eebf740b785e444148d50b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6695505054099076315
+    second: spadedraft_0
+  - first:
+      213: -4366322175500976171
+    second: spadedraft_1
+  - first:
+      213: -2050772093052763925
+    second: spadedraft_2
+  - first:
+      213: -3500127650119063949
+    second: spadedraft_3
+  - first:
+      213: 4791537574357636122
+    second: spadedraft_4
+  - first:
+      213: 7156805736061861291
+    second: spadedraft_5
+  - first:
+      213: -2065569263459526948
+    second: spadedraft_6
+  - first:
+      213: 7878546686301852156
+    second: spadedraft_7
+  - first:
+      213: -2219140369330332259
+    second: spadedraft_8
+  - first:
+      213: -2285206668293890483
+    second: spadedraft_9
+  - first:
+      213: 8094237558993921079
+    second: spadedraft_10
+  - first:
+      213: -2844777832316947702
+    second: spadedraft_11
+  - first:
+      213: 8208600578829029895
+    second: spadedraft_12
+  - first:
+      213: -2209965817428524395
+    second: spadedraft_13
+  - first:
+      213: -4148065449952983062
+    second: spadedraft_14
+  - first:
+      213: 5292170898725736080
+    second: spadedraft_15
+  - first:
+      213: -4413153121057579011
+    second: spadedraft_16
+  - first:
+      213: -2367068895461594089
+    second: spadedraft_17
+  - first:
+      213: 2110242991973701884
+    second: spadedraft_18
+  - first:
+      213: -3800188502664195535
+    second: spadedraft_19
+  - first:
+      213: 9000532329610217297
+    second: spadedraft_20
+  - first:
+      213: -5162971911730589600
+    second: spadedraft_21
+  - first:
+      213: 6647040047860420117
+    second: spadedraft_22
+  - first:
+      213: -5725843191630202527
+    second: spadedraft_23
+  - first:
+      213: 2398785283826620285
+    second: spadedraft_24
+  - first:
+      213: -5077929275458859989
+    second: spadedraft_25
+  - first:
+      213: 1019338148434804077
+    second: spadedraft_26
+  - first:
+      213: 8568000201640620814
+    second: spadedraft_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spadedraft_0
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1523
+        width: 305
+        height: 435
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd478655f563bec50800000000000000
+      internalID: 6695505054099076315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_1
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1527
+        width: 310
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df7a5a7d15b763c0800000000000000
+      internalID: -4366322175500976171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_2
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1521
+        width: 324
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be04e4695a13a83e0800000000000000
+      internalID: -2050772093052763925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_3
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1554
+        width: 314
+        height: 423
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376612a527c0d6fc0800000000000000
+      internalID: -3500127650119063949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_4
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1542
+        width: 308
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1416878906fe7240800000000000000
+      internalID: 4791537574357636122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1524
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badf17806e4125360800000000000000
+      internalID: 7156805736061861291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_6
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1522
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd69780e2bf9553e0800000000000000
+      internalID: -2065569263459526948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1031
+        width: 315
+        height: 429
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf15a570878365d60800000000000000
+      internalID: 7878546686301852156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_8
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1038
+        width: 312
+        height: 454
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d165377970431e0800000000000000
+      internalID: -2219140369330332259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_9
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1035
+        width: 303
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e1df984a05940e0800000000000000
+      internalID: -2285206668293890483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_10
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1133
+        width: 6
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734257fbc22845070800000000000000
+      internalID: 8094237558993921079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_11
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1046
+        width: 321
+        height: 430
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03b7df32a15588d0800000000000000
+      internalID: -2844777832316947702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_12
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1028
+        width: 304
+        height: 447
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7029b244cbecae170800000000000000
+      internalID: 8208600578829029895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_13
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 1153
+        width: 9
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592ca664ccf9451e0800000000000000
+      internalID: -2209965817428524395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_14
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1109
+        width: 6
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae74b7e537c1f66c0800000000000000
+      internalID: -4148065449952983062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_15
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1091
+        width: 8
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e053da461917940800000000000000
+      internalID: 5292170898725736080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_16
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1006
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd4f74e9451c2c0800000000000000
+      internalID: -4413153121057579011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_17
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 536
+        width: 319
+        height: 430
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ca22f716b762fd0800000000000000
+      internalID: -2367068895461594089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_18
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 512
+        width: 301
+        height: 460
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8995612d6194d10800000000000000
+      internalID: 2110242991973701884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_19
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 550
+        width: 306
+        height: 432
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1325d2be0b4034bc0800000000000000
+      internalID: -3800188502664195535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_20
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 550
+        width: 306
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15706d7877058ec70800000000000000
+      internalID: 9000532329610217297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_21
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 554
+        width: 311
+        height: 428
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0609aff96607958b0800000000000000
+      internalID: -5162971911730589600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_22
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 61
+        width: 325
+        height: 423
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e048cb4b70f3c50800000000000000
+      internalID: 6647040047860420117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_23
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 60
+        width: 306
+        height: 433
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169fa4b34f7b980b0800000000000000
+      internalID: -5725843191630202527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_24
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 59
+        width: 305
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d779bee91823a4120800000000000000
+      internalID: 2398785283826620285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_25
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 66
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cc7bd5a329789b0800000000000000
+      internalID: -5077929275458859989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_26
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 72
+        width: 314
+        height: 445
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6df57335aa652e00800000000000000
+      internalID: 1019338148434804077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spadedraft_27
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 60
+        width: 327
+        height: 454
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03b346c9c6a7e670800000000000000
+      internalID: 8568000201640620814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4dec0dd511de7a56b221c19de626c61
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spadedraft_0: 6695505054099076315
+      spadedraft_1: -4366322175500976171
+      spadedraft_10: 8094237558993921079
+      spadedraft_11: -2844777832316947702
+      spadedraft_12: 8208600578829029895
+      spadedraft_13: -2209965817428524395
+      spadedraft_14: -4148065449952983062
+      spadedraft_15: 5292170898725736080
+      spadedraft_16: -4413153121057579011
+      spadedraft_17: -2367068895461594089
+      spadedraft_18: 2110242991973701884
+      spadedraft_19: -3800188502664195535
+      spadedraft_2: -2050772093052763925
+      spadedraft_20: 9000532329610217297
+      spadedraft_21: -5162971911730589600
+      spadedraft_22: 6647040047860420117
+      spadedraft_23: -5725843191630202527
+      spadedraft_24: 2398785283826620285
+      spadedraft_25: -5077929275458859989
+      spadedraft_26: 1019338148434804077
+      spadedraft_27: 8568000201640620814
+      spadedraft_3: -3500127650119063949
+      spadedraft_4: 4791537574357636122
+      spadedraft_5: 7156805736061861291
+      spadedraft_6: -2065569263459526948
+      spadedraft_7: 7878546686301852156
+      spadedraft_8: -2219140369330332259
+      spadedraft_9: -2285206668293890483
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
