@@ -17,4 +17,8 @@ MonoBehaviour:
     shape: 0
     color: 0
   sprite: {fileID: -4366322175500976171, guid: c881b68f65eebf740b785e444148d50b, type: 3}
-  growthSprite: {fileID: 0}
+  growthSprites:
+  - {fileID: 6695505054099076315, guid: c881b68f65eebf740b785e444148d50b, type: 3}
+  - {fileID: -4366322175500976171, guid: c881b68f65eebf740b785e444148d50b, type: 3}
+  - {fileID: -2050772093052763925, guid: c881b68f65eebf740b785e444148d50b, type: 3}
+  growthTime: 30

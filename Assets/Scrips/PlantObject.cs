@@ -1,6 +1,5 @@
-using System;
+using System.Collections;
 using UnityEngine;
-using UnityEngine.EventSystems;
 
 public class PlantObject : DraggableObject
 {
@@ -9,7 +8,15 @@ public class PlantObject : DraggableObject
 
     void Awake()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        if (!TryGetComponent<SpriteRenderer>(out spriteRenderer))
+            spriteRenderer = gameObject.AddComponent<SpriteRenderer>();
+
+        StartCoroutine(Initialize());
+    }
+
+    IEnumerator Initialize()
+    {
+        yield return null;
 
         spriteRenderer.sprite = plant.sprite;
     }
@@ -36,7 +43,8 @@ public class PlantObject : DraggableObject
             if (offset.x < GridManager.gridManager.cellSize && offset.y < GridManager.gridManager.cellSize)
             {
                 transform.position = position;
-                GridManager.gridManager.grid[coord] = new GridPlant();
+                GridManager.gridManager.CreatePlant(coord, plant);
+                Destroy(gameObject);
                 break;
             }
         }

@@ -1,10 +1,11 @@
 using System.Collections.Generic;
+using NUnit.Framework;
 using UnityEngine;
 
 public class GridManager : MonoBehaviour
 {
     public int gridSize;
-    public int cellSize;
+    public float cellSize;
     public Dictionary<Vector2Int, GridObject> grid = new Dictionary<Vector2Int, GridObject>();
     public Dictionary<Vector2Int, Vector2> gridWorld = new Dictionary<Vector2Int, Vector2>();
     public static GridManager gridManager;
@@ -16,8 +17,8 @@ public class GridManager : MonoBehaviour
     {
         gridManager = this;
 
-        garden.localPosition = new Vector3((float)gridSize / 2, (float)gridSize / 2, 1);
-        garden.localScale = new Vector3(gridSize, gridSize, 1);
+        garden.localPosition = new Vector3((float)gridSize * cellSize / 2, (float)gridSize * cellSize / 2, 1);
+        garden.localScale = new Vector3(gridSize * cellSize, gridSize * cellSize, 1);
 
         origin = transform.position;
     }
@@ -32,9 +33,34 @@ public class GridManager : MonoBehaviour
             }
         }
     }
-    void FixedUpdate()
+    void Update()
     {
-        
+        AdvancePlants();
+    }
+    public void CreatePlant(Vector2Int coord, PlantSO plant)
+    {
+        GridPlant gridPlant = new GridPlant(plant, coord);
+
+        grid[coord] = gridPlant;
+
+        Vector2 worldPos = new Vector2(gridWorld[coord].x + (cellSize / 2), gridWorld[coord].y + (cellSize / 2));
+
+        gridPlant.growingPlant.transform.position = worldPos;
+    }
+
+    void AdvancePlants()
+    {
+        foreach(var kvp in grid)
+        {
+            GridObject gridObject = kvp.Value;
+
+            if (gridObject.currentType != GridObject.ObjectType.Plant)
+                continue;
+
+            GridPlant plant = gridObject as GridPlant;
+
+            plant.AdvanceGrowth(Time.deltaTime);
+        }
     }
 
     void OnDrawGizmos()
@@ -61,7 +87,7 @@ public class GridManager : MonoBehaviour
             }
 
             Gizmos.color = color;
-            Gizmos.DrawCube(new Vector3(coord.x + 0.5f, coord.y + 0.5f), new Vector3(0.5f, 0.5f));
+            Gizmos.DrawCube(new Vector3(coord.x + (cellSize / 2), coord.y + (cellSize / 2)), new Vector3(0.5f, 0.5f));
         }
     }
 }
