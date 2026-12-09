@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlantSO
   plantData:
     number: 2
-    shape: 0
-    color: 0
+    shape: 2
+    color: 2
   sprite: {fileID: -4366322175500976171, guid: c881b68f65eebf740b785e444148d50b, type: 3}
   growthSprites:
   - {fileID: 6695505054099076315, guid: c881b68f65eebf740b785e444148d50b, type: 3}

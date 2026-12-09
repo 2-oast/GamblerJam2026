@@ -21,6 +21,13 @@ public struct PlantData : IEquatable<PlantData>
     public Shape shape;
     public Color color;
 
+    public PlantData(int n, Color c, Shape s)
+    {
+        number = n;
+        color = c;
+        shape = s;
+    }
+
     public bool Equals(PlantData other)
     {
         return number == other.number && shape == other.shape && color == other.color;

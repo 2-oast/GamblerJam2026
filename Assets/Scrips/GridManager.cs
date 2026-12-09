@@ -6,6 +6,8 @@ public class GridManager : MonoBehaviour
 {
     public int gridSize;
     public float cellSize;
+    public float mutationFrequency;
+    private float mutationTimer;
     public Dictionary<Vector2Int, GridObject> grid = new Dictionary<Vector2Int, GridObject>();
     public Dictionary<Vector2Int, Vector2> gridWorld = new Dictionary<Vector2Int, Vector2>();
     public static GridManager gridManager;
@@ -15,6 +17,8 @@ public class GridManager : MonoBehaviour
 
     void Awake()
     {
+        mutationTimer = mutationFrequency;
+
         gridManager = this;
 
         garden.localPosition = new Vector3((float)gridSize * cellSize / 2, (float)gridSize * cellSize / 2, 1);
@@ -36,6 +40,14 @@ public class GridManager : MonoBehaviour
     void Update()
     {
         AdvancePlants();
+
+        mutationTimer -= Time.deltaTime;
+
+        if (mutationTimer < 0)
+        {
+            MutationManager.mutationManager.AdvanceGeneration();
+            mutationTimer = mutationFrequency;
+        }
     }
     public void CreatePlant(Vector2Int coord, PlantSO plant)
     {
