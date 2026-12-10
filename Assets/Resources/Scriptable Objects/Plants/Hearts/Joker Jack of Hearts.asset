@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75663523cae818633a129248ce54131d, type: 3}
+  m_Name: Joker Jack of Hearts
+  m_EditorClassIdentifier: Assembly-CSharp::PlantSO
+  plantData:
+    number: 16
+    shape: 2
+    color: 1
+  sprite: {fileID: 5470584163919132808, guid: 8444b914fa24259f982c304ab56360c3, type: 3}
+  growthSprites:
+  - {fileID: -1075649372140747161, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  - {fileID: -2067393215252074781, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  - {fileID: -1948653668876423033, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  - {fileID: -246315187023830224, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  growthTime: 30

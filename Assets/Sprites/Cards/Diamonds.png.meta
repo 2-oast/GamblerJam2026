@@ -1,0 +1,701 @@
+fileFormatVersion: 2
+guid: 1681591dba72c49df9b605edf2504b83
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1930839287912332762
+    second: Diamonds_0
+  - first:
+      213: -4180039516846402663
+    second: Diamonds_1
+  - first:
+      213: -7550446514286331383
+    second: Diamonds_2
+  - first:
+      213: -1189264683318500452
+    second: Diamonds_3
+  - first:
+      213: 5489425550423852611
+    second: Diamonds_4
+  - first:
+      213: -129344682377229948
+    second: Diamonds_5
+  - first:
+      213: 4706147864203298530
+    second: Diamonds_6
+  - first:
+      213: -8609163736557127468
+    second: Diamonds_7
+  - first:
+      213: 2271373999398222149
+    second: Diamonds_8
+  - first:
+      213: -9054866390690767207
+    second: Diamonds_9
+  - first:
+      213: 7169267357523271611
+    second: Diamonds_10
+  - first:
+      213: 2280115057347858601
+    second: Diamonds_11
+  - first:
+      213: -3158540903589798737
+    second: Diamonds_12
+  - first:
+      213: -1868697851134581415
+    second: Diamonds_13
+  - first:
+      213: 2512648997399747585
+    second: Diamonds_14
+  - first:
+      213: -8646302099248395833
+    second: Diamonds_15
+  - first:
+      213: -2534762763642185653
+    second: Diamonds_16
+  - first:
+      213: -1650918001565586675
+    second: Diamonds_17
+  - first:
+      213: -6750144258305067158
+    second: Diamonds_18
+  - first:
+      213: 627927913335781929
+    second: Diamonds_19
+  - first:
+      213: 131453378626415463
+    second: Diamonds_20
+  - first:
+      213: 1653734725422337786
+    second: Diamonds_21
+  - first:
+      213: 3103425773972645410
+    second: Diamonds_22
+  - first:
+      213: -2113771758377868220
+    second: Diamonds_23
+  - first:
+      213: 2754317131155222907
+    second: Diamonds_24
+  - first:
+      213: 6675541877736055571
+    second: Diamonds_25
+  - first:
+      213: 5117812752563848825
+    second: Diamonds_26
+  - first:
+      213: 6402567991291527298
+    second: Diamonds_27
+  - first:
+      213: -7718651764755836884
+    second: Diamonds_28
+  - first:
+      213: 3411071737118596492
+    second: Diamonds_29
+  - first:
+      213: -6582579252509049296
+    second: Diamonds_30
+  - first:
+      213: 4100084778379357478
+    second: Diamonds_31
+  - first:
+      213: -4349928205481451985
+    second: Diamonds_32
+  - first:
+      213: -1477154173991367250
+    second: Diamonds_33
+  - first:
+      213: 7423325459551865334
+    second: Diamonds_34
+  - first:
+      213: 7358243519194470799
+    second: Diamonds_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 384
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Diamonds_1
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1523
+        width: 300
+        height: 437
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993564bc4348df5c0800000000000000
+      internalID: -4180039516846402663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_2
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1531
+        width: 319
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a706436ec673790800000000000000
+      internalID: -7550446514286331383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_3
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1534
+        width: 317
+        height: 437
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9322ee4212ee7fe0800000000000000
+      internalID: -1189264683318500452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_4
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1554
+        width: 339
+        height: 428
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34687f1347b5e2c40800000000000000
+      internalID: 5489425550423852611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_5
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 1536
+        width: 312
+        height: 437
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489c15952b9743ef0800000000000000
+      internalID: -129344682377229948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_7
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1047
+        width: 321
+        height: 453
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d87655e13b168880800000000000000
+      internalID: -8609163736557127468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_9
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1035
+        width: 325
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ed04e0ef6a65280800000000000000
+      internalID: -9054866390690767207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_11
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1042
+        width: 321
+        height: 436
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a01d38609894af10800000000000000
+      internalID: 2280115057347858601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_12
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1034
+        width: 307
+        height: 452
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac1df868cb9a24d0800000000000000
+      internalID: -3158540903589798737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_13
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1020
+        width: 314
+        height: 455
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9556696843d0116e0800000000000000
+      internalID: -1868697851134581415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_14
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 552
+        width: 318
+        height: 455
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cd04753f8bed220800000000000000
+      internalID: 2512648997399747585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 539
+        width: 326
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48583b32b6b2dcd0800000000000000
+      internalID: -2534762763642185653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_21
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 534
+        width: 334
+        height: 461
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afec68d88fe33f610800000000000000
+      internalID: 1653734725422337786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_22
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 555
+        width: 333
+        height: 427
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2266e6c7c45911b20800000000000000
+      internalID: 3103425773972645410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_23
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 520
+        width: 330
+        height: 452
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44462a5f8cf5aa2e0800000000000000
+      internalID: -2113771758377868220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_28
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 75
+        width: 319
+        height: 442
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2059c87d17d1e490800000000000000
+      internalID: -7718651764755836884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_29
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 65
+        width: 367
+        height: 449
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d145a1caf865f20800000000000000
+      internalID: 3411071737118596492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_30
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 61
+        width: 305
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e775cbb0bf5a4a0800000000000000
+      internalID: -6582579252509049296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_31
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 60
+        width: 308
+        height: 429
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62da94cf16d66e830800000000000000
+      internalID: 4100084778379357478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Diamonds_33
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 50
+        width: 305
+        height: 446
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead42c4ea18108be0800000000000000
+      internalID: -1477154173991367250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cc4c96d03beca26ba870dc0e747a1617
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Diamonds_0: 1930839287912332762
+      Diamonds_1: -4180039516846402663
+      Diamonds_10: 7169267357523271611
+      Diamonds_11: 2280115057347858601
+      Diamonds_12: -3158540903589798737
+      Diamonds_13: -1868697851134581415
+      Diamonds_14: 2512648997399747585
+      Diamonds_15: -8646302099248395833
+      Diamonds_16: -2534762763642185653
+      Diamonds_17: -1650918001565586675
+      Diamonds_18: -6750144258305067158
+      Diamonds_19: 627927913335781929
+      Diamonds_2: -7550446514286331383
+      Diamonds_20: 131453378626415463
+      Diamonds_21: 1653734725422337786
+      Diamonds_22: 3103425773972645410
+      Diamonds_23: -2113771758377868220
+      Diamonds_24: 2754317131155222907
+      Diamonds_25: 6675541877736055571
+      Diamonds_26: 5117812752563848825
+      Diamonds_27: 6402567991291527298
+      Diamonds_28: -7718651764755836884
+      Diamonds_29: 3411071737118596492
+      Diamonds_3: -1189264683318500452
+      Diamonds_30: -6582579252509049296
+      Diamonds_31: 4100084778379357478
+      Diamonds_32: -4349928205481451985
+      Diamonds_33: -1477154173991367250
+      Diamonds_34: 7423325459551865334
+      Diamonds_35: 7358243519194470799
+      Diamonds_4: 5489425550423852611
+      Diamonds_5: -129344682377229948
+      Diamonds_6: 4706147864203298530
+      Diamonds_7: -8609163736557127468
+      Diamonds_8: 2271373999398222149
+      Diamonds_9: -9054866390690767207
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 58581369180840573}
   - component: {fileID: 1393849478742253063}
   - component: {fileID: 5359331630026215811}
-  - component: {fileID: 6148757477953982802}
+  - component: {fileID: -6271783590185630415}
   m_Layer: 0
   m_Name: Card
   m_TagString: Untagged
@@ -83,12 +83,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7156805736061861291, guid: c881b68f65eebf740b785e444148d50b, type: 3}
+  m_Sprite: {fileID: -7550446514286331383, guid: 1681591dba72c49df9b605edf2504b83, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.2460938, y: 1.71875}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -108,16 +108,13 @@ MonoBehaviour:
   isDragging: 0
   speed: 6
   plant: {fileID: 11400000, guid: 2727a3833e30ac1ac8a356ec5ead171a, type: 2}
---- !u!58 &6148757477953982802
-CircleCollider2D:
+--- !u!65 &-6271783590185630415
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 409351012237583217}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -126,21 +123,9 @@ CircleCollider2D:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
   m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.256469, y: 1.7803988, z: 1}
+  m_Center: {x: 0.010991573, y: -0.0018320084, z: 0}

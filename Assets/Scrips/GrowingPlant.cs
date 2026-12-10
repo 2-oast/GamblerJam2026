@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -8,6 +9,8 @@ public class GrowingPlant : MonoBehaviour
     public PlantSO plantSO;
     public Vector2Int coord;
     private SpriteRenderer spriteRenderer;
+    [SerializeField]
+    private SpriteRenderer bud;
     public bool isMature = false;
     private int stage = 0;
 
@@ -15,6 +18,7 @@ public class GrowingPlant : MonoBehaviour
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
 
+        bud = transform.GetChild(0).GetComponent<SpriteRenderer>();
         StartCoroutine(Initialize());
     }
 
@@ -22,7 +26,8 @@ public class GrowingPlant : MonoBehaviour
     {
         yield return null;
 
-        spriteRenderer.sprite = growthSprites[stage];
+        spriteRenderer.sprite = growthSprites[0];
+
     }
 
     public void Grow()
@@ -36,6 +41,7 @@ public class GrowingPlant : MonoBehaviour
     {
         isMature = true;
         CircleCollider2D collider = gameObject.AddComponent<CircleCollider2D>();
+        bud.sprite = plantSO.sprite;
         collider.radius = (GridManager.gridManager.cellSize / 2) - 0.2f;
     }
 

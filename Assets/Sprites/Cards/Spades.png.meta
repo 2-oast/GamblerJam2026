@@ -132,7 +132,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 256
+  spritePixelsToUnits: 384
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -291,50 +291,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spadedraft_5
-      rect:
-        serializedVersion: 2
-        x: 640
-        y: 1524
-        width: 8
-        height: 6
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: badf17806e4125360800000000000000
-      internalID: 7156805736061861291
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spadedraft_6
-      rect:
-        serializedVersion: 2
-        x: 1025
-        y: 1522
-        width: 16
-        height: 6
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cd69780e2bf9553e0800000000000000
-      internalID: -2065569263459526948
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spadedraft_7
       rect:
         serializedVersion: 2
@@ -401,28 +357,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spadedraft_10
-      rect:
-        serializedVersion: 2
-        x: 853
-        y: 1133
-        width: 6
-        height: 30
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 734257fbc22845070800000000000000
-      internalID: 8094237558993921079
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spadedraft_11
       rect:
         serializedVersion: 2
@@ -449,9 +383,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1542
-        y: 1028
-        width: 304
-        height: 447
+        y: 1050
+        width: 315
+        height: 425
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -462,94 +396,6 @@ TextureImporter:
       bones: []
       spriteID: 7029b244cbecae170800000000000000
       internalID: 8208600578829029895
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spadedraft_13
-      rect:
-        serializedVersion: 2
-        x: 1836
-        y: 1153
-        width: 9
-        height: 44
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 592ca664ccf9451e0800000000000000
-      internalID: -2209965817428524395
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spadedraft_14
-      rect:
-        serializedVersion: 2
-        x: 854
-        y: 1109
-        width: 6
-        height: 25
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae74b7e537c1f66c0800000000000000
-      internalID: -4148065449952983062
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spadedraft_15
-      rect:
-        serializedVersion: 2
-        x: 1839
-        y: 1091
-        width: 8
-        height: 45
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 09e053da461917940800000000000000
-      internalID: 5292170898725736080
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spadedraft_16
-      rect:
-        serializedVersion: 2
-        x: 232
-        y: 1006
-        width: 13
-        height: 8
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dffd4f74e9451c2c0800000000000000
-      internalID: -4413153121057579011
       vertices: []
       indices: 
       edges: []
@@ -581,9 +427,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 513
-        y: 512
-        width: 301
-        height: 460
+        y: 528
+        width: 303
+        height: 444
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -726,28 +572,6 @@ TextureImporter:
       bones: []
       spriteID: d779bee91823a4120800000000000000
       internalID: 2398785283826620285
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spadedraft_25
-      rect:
-        serializedVersion: 2
-        x: 914
-        y: 66
-        width: 10
-        height: 6
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b2cc7bd5a329789b0800000000000000
-      internalID: -5077929275458859989
       vertices: []
       indices: 
       edges: []

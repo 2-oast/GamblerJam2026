@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75663523cae818633a129248ce54131d, type: 3}
+  m_Name: Jack of Diamonds
+  m_EditorClassIdentifier: Assembly-CSharp::PlantSO
+  plantData:
+    number: 11
+    shape: 1
+    color: 1
+  sprite: {fileID: -2534762763642185653, guid: 1681591dba72c49df9b605edf2504b83, type: 3}
+  growthSprites:
+  - {fileID: -4973914297406830474, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  - {fileID: 4341251503128949789, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  - {fileID: -1833174063103763369, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  - {fileID: -246315187023830224, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
+  growthTime: 28

@@ -14,6 +14,9 @@ public class GridManager : MonoBehaviour
     private Vector3 origin;
     [SerializeField]
     private Transform garden;
+    [SerializeField]
+    private SpriteRenderer gardenRenderer;
+
 
     void Awake()
     {
@@ -21,8 +24,10 @@ public class GridManager : MonoBehaviour
 
         gridManager = this;
 
+        transform.position = new Vector3(-(float)gridSize * cellSize / 2, -(float)gridSize * cellSize / 2, 1);
         garden.localPosition = new Vector3((float)gridSize * cellSize / 2, (float)gridSize * cellSize / 2, 1);
-        garden.localScale = new Vector3(gridSize * cellSize, gridSize * cellSize, 1);
+        garden.localScale = new Vector3(cellSize, cellSize);
+        gardenRenderer.size = new Vector2Int(gridSize, gridSize);
 
         origin = transform.position;
     }
