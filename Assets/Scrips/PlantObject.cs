@@ -14,6 +14,13 @@ public class PlantObject : DraggableObject
         StartCoroutine(Initialize());
     }
 
+    internal override void OnMouseDown()
+    {
+        base.OnMouseDown();
+
+        spriteRenderer.sortingOrder =  GameController.gameController.highestLayer++;
+    }
+
     IEnumerator Initialize()
     {
         yield return null;
@@ -47,6 +54,20 @@ public class PlantObject : DraggableObject
                 Destroy(gameObject);
                 break;
             }
+        }
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (isDragging)
+            return;
+
+        if (collision.transform.CompareTag("Destroy Card"))
+        {
+            IInteractCard interactCard = collision.transform.GetComponent<IInteractCard>();
+            interactCard.OnInteract(plant);
+
+            Destroy(gameObject);
         }
     }
 }

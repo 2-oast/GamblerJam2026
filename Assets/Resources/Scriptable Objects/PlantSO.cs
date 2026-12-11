@@ -9,6 +9,6 @@ public class PlantSO : ScriptableObject
     public float growthTime;
     public void SpecialFunction()
     {
-        //idk maybe u want to be special?
+
     }
 }

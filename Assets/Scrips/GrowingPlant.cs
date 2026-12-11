@@ -41,6 +41,7 @@ public class GrowingPlant : MonoBehaviour
     {
         isMature = true;
         CircleCollider2D collider = gameObject.AddComponent<CircleCollider2D>();
+        spriteRenderer.sprite = growthSprites[growthSprites.Length - 1];
         bud.sprite = plantSO.sprite;
         collider.radius = (GridManager.gridManager.cellSize / 2) - 0.2f;
     }

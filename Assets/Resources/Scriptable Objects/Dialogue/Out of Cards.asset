@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d4cba633b24d32e58620937e6009fcb, type: 3}
+  m_Name: Out of Cards
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  dialogues:
+  - text: Umm
+    sprite: {fileID: -4137714827947494101, guid: 8573506beb687885aba6e347d072027b, type: 3}
+    speed: 0.15
+    skippable: 0
+  - text: You,. uh..
+    sprite: {fileID: -4137714827947494101, guid: 8573506beb687885aba6e347d072027b, type: 3}
+    speed: 0.15
+    skippable: 0
+  - text: Ran out of cards...
+    sprite: {fileID: -4137714827947494101, guid: 8573506beb687885aba6e347d072027b, type: 3}
+    speed: 0.05
+    skippable: 1
+  - text: But don't worry!
+    sprite: {fileID: 5389948007866672867, guid: 8573506beb687885aba6e347d072027b, type: 3}
+    speed: 0.05
+    skippable: 1
+  - text: I always keep an extra with me!
+    sprite: {fileID: -4942415136138387642, guid: bc5110a22b2348cb08bf2a2cafd1189a, type: 3}
+    speed: 0.05
+    skippable: 1

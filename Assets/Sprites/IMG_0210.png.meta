@@ -108,10 +108,10 @@ TextureImporter:
         serializedVersion: 2
         x: 152
         y: 384
-        width: 742
+        width: 796
         height: 1240
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -130,10 +130,10 @@ TextureImporter:
         serializedVersion: 2
         x: 1119
         y: 407
-        width: 826
+        width: 796
         height: 1240
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -150,7 +150,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 87b0f9d2664c97a82b5c919379e50d58
     internalID: 0
     vertices: []
     indices: 

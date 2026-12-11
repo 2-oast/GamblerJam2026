@@ -60,17 +60,27 @@ public class GridManager : MonoBehaviour
 
         grid[coord] = gridPlant;
 
-        Vector2 worldPos = new Vector2(gridWorld[coord].x + (cellSize / 2), gridWorld[coord].y + (cellSize / 2));
+        Vector3 worldPos = new Vector3(gridWorld[coord].x + (cellSize / 2), gridWorld[coord].y + (cellSize / 2), 0.5f);
 
         gridPlant.growingPlant.transform.position = worldPos;
+
+        GameController.gameController.cardCount++;
     }
 
     void AdvancePlants()
     {
-        foreach(var kvp in grid)
-        {
-            GridObject gridObject = kvp.Value;
+        GridObject[] gridArray = new GridObject[grid.Count];
 
+        int i = 0;
+
+        foreach (var kvp in grid)
+        {
+            gridArray[i] = kvp.Value;
+            i++;
+        }
+    
+        foreach(GridObject gridObject in gridArray)
+        {
             if (gridObject.currentType != GridObject.ObjectType.Plant)
                 continue;
 
