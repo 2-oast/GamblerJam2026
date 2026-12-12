@@ -196,7 +196,7 @@ public class MutationManager : MonoBehaviour
             return 1;
         if (Either(1, 14))
             return 15;
-        if (n1 + n1 == 15)
+        if (n1 + n2 == 15)
             return 14;
         if (Either(11, 14))
             return 16;

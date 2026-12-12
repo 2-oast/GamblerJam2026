@@ -51,6 +51,7 @@ public class PlantObject : DraggableObject
             {
                 transform.position = position;
                 GridManager.gridManager.CreatePlant(coord, plant);
+                GameController.gameController.cardCount--;
                 Destroy(gameObject);
                 break;
             }

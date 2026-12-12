@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class DraggableObject : MonoBehaviour
 {
+    public Vector2 upperBound;
+    public Vector2 lowerBound;
     private Vector3 offset;
 
     [SerializeField]
@@ -19,7 +21,13 @@ public class DraggableObject : MonoBehaviour
     {
         isDragging = true;
 
-        transform.position = Vector3.Lerp(transform.position, GetMouseWorldPos() + offset, speed);
+        Vector3 testPos = Vector3.Lerp(transform.position, GetMouseWorldPos() + offset, speed);
+
+        if (testPos.x > upperBound.x || testPos.y > upperBound.y||
+            testPos.x < lowerBound.x || testPos.y < lowerBound.y)
+            return;
+        else
+            transform.position = testPos;
     }
     virtual internal void OnMouseUp()
     {

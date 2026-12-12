@@ -106,6 +106,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d554ab0a67854b8a7b7c922fb187c635, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Plant
+  upperBound: {x: 8, y: 4.5}
+  lowerBound: {x: -8, y: -4.5}
   isDragging: 0
   speed: 20
   plant: {fileID: 11400000, guid: 55fd51da03801cd04bf5f78cbca91a2f, type: 2}

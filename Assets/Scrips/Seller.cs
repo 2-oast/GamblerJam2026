@@ -10,7 +10,7 @@ public class Seller : MonoBehaviour, IInteractCard
 
     float Evaluate(PlantData plant)
     {
-        float baseVal = Mathf.Pow(1.2f, plant.number);
+        float baseVal = Mathf.Pow(1.2f, plant.number + 1) - 1;
 
         if (plant.shape == PlantData.Shape.Heart)
             baseVal *= 1.5f;
