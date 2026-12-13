@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Spade to Spade
   m_EditorClassIdentifier: Assembly-CSharp::MutationSO
   size: {x: 3, y: 1}
-  chance: 1
+  chance: 0.6
   mutationPattern:
   - empty: 0
     target: 0
@@ -33,4 +33,5 @@ MonoBehaviour:
   function: 0
   outputShape: 2
   outputColor: 2
+  minNumber: 0
   outputNumber: 0

@@ -53,13 +53,13 @@ public class MutationManager : MonoBehaviour
             {
                 if (!CheckCoord(new Vector2Int(coord.x + x, coord.y + y), mutation.mutationPattern[i]))
                     return false;
-                
-                if (UnityEngine.Random.value > mutation.chance)
-                    return false;
 
                 i++;
             }
         }
+
+        if (UnityEngine.Random.value > mutation.chance)
+            return false;
 
         return true;
     }
@@ -98,7 +98,7 @@ public class MutationManager : MonoBehaviour
             MutationSO mutation = pattern.mutation;
             Vector2Int coord = pattern.coord;
 
-            GridPlant[] activePlants = new GridPlant[2];
+            List<GridPlant> activePlants = new List<GridPlant>();
 
             int sizeY = mutation.size.y;
             int sizeX = mutation.size.x;
@@ -125,10 +125,7 @@ public class MutationManager : MonoBehaviour
 
                     GridPlant plant = GridManager.gridManager.grid[gridCoord] as GridPlant;
 
-                    if (activePlants[0] == null)
-                        activePlants[0] = plant;
-                    else
-                        activePlants[1] = plant;
+                    activePlants.Add(plant);
 
                     i++;
                 }
@@ -137,15 +134,14 @@ public class MutationManager : MonoBehaviour
             if (target.x == -1)
                 throw new System.Exception("Invalid Target");
 
-            CreatePlant(mutation, activePlants, target);
+            GridPlant[] activePlantsArray = activePlants.ToArray();
+
+            CreatePlant(mutation, activePlantsArray, target);
         }
     }
 
     void CreatePlant(MutationSO mutation, GridPlant[] plants, Vector2Int target)
     {
-        int n1 = plants[0].plant.plantData.number;
-        int n2 = plants[1].plant.plantData.number;
-
         PlantData.Color color = mutation.outputColor;
         PlantData.Shape shape = mutation.outputShape;
         int number;
@@ -153,6 +149,8 @@ public class MutationManager : MonoBehaviour
         switch(mutation.function)
         {
             case MutationSO.Function.Addition:
+                int n1 = plants[0].plant.plantData.number;
+                int n2 = plants[1].plant.plantData.number;
                 number = SolveAddition(n1, n2);
                 break;
             case MutationSO.Function.Subtraction:
@@ -163,6 +161,17 @@ public class MutationManager : MonoBehaviour
             default:
                 number = 1;
                 break;
+        }
+
+        if (mutation.minNumber != 0)
+        {
+            int total = 0;
+
+            foreach (GridPlant plant in plants)
+                total += plant.plant.plantData.number;
+            
+            if (total < mutation.minNumber)
+                return;
         }
 
         PlantData newPlant = new PlantData(number, color, shape);

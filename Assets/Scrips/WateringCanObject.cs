@@ -6,6 +6,8 @@ public class WateringCanObject : DraggableObject
     public float coolDown;
     [SerializeField]
     private bool usable;
+    public Animator animator;
+    public AudioSource source;
     private float currentTime;
     void Update()
     {
@@ -44,7 +46,8 @@ public class WateringCanObject : DraggableObject
             {
                 GridPlant plant = GridManager.gridManager.grid[coord] as GridPlant;
                 plant.AdvanceGrowth(time);
-
+                animator.SetTrigger("Water");
+                source.Play();
                 currentTime = coolDown;
 
                 break;

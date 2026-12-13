@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class PlantObject : DraggableObject
 {
+    public AudioSource source;
     public PlantSO plant;
     private SpriteRenderer spriteRenderer;
 
@@ -49,6 +50,7 @@ public class PlantObject : DraggableObject
 
             if (offset.x < GridManager.gridManager.cellSize && offset.y < GridManager.gridManager.cellSize)
             {
+                source.Play();
                 transform.position = position;
                 GridManager.gridManager.CreatePlant(coord, plant);
                 GameController.gameController.cardCount--;

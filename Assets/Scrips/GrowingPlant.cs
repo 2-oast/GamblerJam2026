@@ -14,20 +14,12 @@ public class GrowingPlant : MonoBehaviour
     public bool isMature = false;
     private int stage = 0;
 
-    void Awake()
+    public void Initialize()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
 
         bud = transform.GetChild(0).GetComponent<SpriteRenderer>();
-        StartCoroutine(Initialize());
-    }
-
-    IEnumerator Initialize()
-    {
-        yield return null;
-
         spriteRenderer.sprite = growthSprites[0];
-
     }
 
     public void Grow()
@@ -51,12 +43,19 @@ public class GrowingPlant : MonoBehaviour
         if (!isMature)
             return;
         
+        if (plantSO.plantData.number == 15)
+            DialogueManager.dialogueManager.StartDialogue("Stabby Joker", true);
+        if (plantSO.plantData.number == 20)
+            DialogueManager.dialogueManager.StartDialogue("Emperex", true);
+        
         GameObject go = Instantiate(Resources.Load<GameObject>("Card"));
         PlantObject po = go.GetComponent<PlantObject>();
 
         po.plant = plantSO;
         go.transform.position = gameObject.transform.position;
         go.name = transform.name;
+
+        DialogueManager.dialogueManager.StartDialogue(plantSO.name, true);
 
         GridManager.gridManager.grid[coord] = new Empty();
         Destroy(gameObject);

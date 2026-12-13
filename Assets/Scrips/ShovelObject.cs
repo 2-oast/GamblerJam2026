@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class ShovelObject : DraggableObject
 {
+    public AudioSource source;
     internal override void OnMouseUp()
     {
         base.OnMouseUp();
@@ -25,7 +26,9 @@ public class ShovelObject : DraggableObject
             if (offset.x < GridManager.gridManager.cellSize && offset.y < GridManager.gridManager.cellSize)
             {
                 GridPlant plant = GridManager.gridManager.grid[coord] as GridPlant;
-
+                
+                source.Play();
+                DialogueManager.dialogueManager.StartDialogue("Shovel", true);
                 Destroy(plant.growingPlant.gameObject);
                 GridManager.gridManager.grid[coord] = new Empty();
                 GameController.gameController.cardCount--;

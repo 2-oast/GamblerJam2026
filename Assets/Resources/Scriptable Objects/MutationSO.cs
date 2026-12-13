@@ -11,6 +11,7 @@ public class MutationSO : ScriptableObject
     public Function function;
     public PlantData.Shape outputShape;
     public PlantData.Color outputColor;
+    public float minNumber;
     [Tooltip("For use when Function is set to 'Locked'")]
     public int outputNumber;
 

@@ -17,7 +17,7 @@ MonoBehaviour:
     sprite: {fileID: -4137714827947494101, guid: 8573506beb687885aba6e347d072027b, type: 3}
     speed: 0.15
     skippable: 0
-  - text: You,. uh..
+  - text: You... uh..
     sprite: {fileID: -4137714827947494101, guid: 8573506beb687885aba6e347d072027b, type: 3}
     speed: 0.15
     skippable: 0

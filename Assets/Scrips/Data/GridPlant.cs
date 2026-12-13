@@ -10,7 +10,7 @@ public class GridPlant : GridObject
     private float progressInterval;
     private float currentProgress;
     private Vector2Int coord;
-    private const float ACE_SPREAD = 0.06f;
+    private const float ACE_SPREAD = 0.12f;
     public GridPlant(PlantSO plantSO, Vector2Int c)
     {
         plant = plantSO;
@@ -30,6 +30,8 @@ public class GridPlant : GridObject
         growthTimer = plant.growthTime;
         progressInterval = growthTimer / (plant.growthSprites.Length - 1);
         currentProgress = progressInterval;
+
+        growingPlant.Initialize();
 
         isMature = false;
     }

@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -12,6 +13,12 @@ public class DialogueManager : MonoBehaviour
     public DialogueSO[] dialogues;
     public Image character;
     public Sprite defaultSprite;
+    public bool playTutorial;
+    [Header("Audio")]
+    public AudioSource audioSource;
+    public AudioClip clip;
+    public Vector2 pitchRange;
+    private HashSet<int> blockedDialogue = new HashSet<int>();
     public bool activeText {get; private set;}
     bool interacted;
 
@@ -22,7 +29,8 @@ public class DialogueManager : MonoBehaviour
     }
     void Start()
     {
-        //StartDialogue("Test");
+        if (playTutorial)
+            StartDialogue("Tutorial");
     }
 
     void Update()
@@ -30,20 +38,41 @@ public class DialogueManager : MonoBehaviour
         textBox.SetActive(activeText);
     }
 
-    public void StartDialogue(string dialogueName)
+    void PlayAudio()
     {
-        StopAllCoroutines();
+        audioSource.pitch = Random.Range(pitchRange.x, pitchRange.y);
 
-        DialogueSO dialogue = dialogues[0];
+        audioSource.Play();
+    }
 
-        foreach (DialogueSO dialogueSO in dialogues)
+    public void StartDialogue(string dialogueName, bool oneTime = false)
+    {
+        DialogueSO dialogue = null;
+
+        for (int i = 0; i < dialogues.Length; i++)
         {
-            if (dialogueSO.name == dialogueName)
-                dialogue = dialogueSO;
+            DialogueSO dialogueSO = dialogues[i];
+
+            if (blockedDialogue.Contains(i))
+                continue;
+
+            if (dialogueSO.name != dialogueName)
+                continue;
+            
+            if (oneTime)
+                blockedDialogue.Add(i);
+            
+            dialogue = dialogueSO;
         }
 
         interacted = false;
 
+        if (dialogue is null)
+        {
+            return;
+        }
+
+        StopAllCoroutines();
         StartCoroutine(PlayDialogue(dialogue));
     }
 
@@ -69,6 +98,8 @@ public class DialogueManager : MonoBehaviour
 
             while (characterIndex < totalCharacters)
             {
+                PlayAudio();
+
                 char character = rawText[characterIndex];
 
                 outputText = $"{outputText}{character}";

@@ -16,7 +16,7 @@ MonoBehaviour:
     number: 14
     shape: 2
     color: 2
-  sprite: {fileID: 7482667652216324306, guid: 014fb7958e9768373802e36d2c7a6c68, type: 3}
+  sprite: {fileID: -5893094449269121301, guid: 87585fd22f37f352d99b34efc06b7a2e, type: 3}
   growthSprites:
   - {fileID: 6966425214227539259, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}
   - {fileID: 2651957238010424893, guid: 79c8427a6e5e80cc4a165a675053c1b7, type: 3}

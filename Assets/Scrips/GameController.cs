@@ -28,5 +28,10 @@ public class GameController : MonoBehaviour
             GameObject go = (GameObject)Instantiate(Resources.Load("Card"));
             go.transform.position = spawn.position;
         }
+
+        if (cardCount > 15)
+        {
+            DialogueManager.dialogueManager.StartDialogue("Overrun", true);
+        }
     }
 }

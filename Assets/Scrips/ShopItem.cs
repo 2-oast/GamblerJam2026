@@ -1,6 +1,7 @@
 using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class ShopItem : MonoBehaviour
 {
@@ -9,7 +10,8 @@ public class ShopItem : MonoBehaviour
     public TMP_Text text;
     public string soldOutText;
     public Color soldOutColor;
-    public Action action;
+    public string itemName;
+    public UnityEvent buyEvent;
     [SerializeField]
     private bool buyable = true;
 
@@ -19,14 +21,19 @@ public class ShopItem : MonoBehaviour
     }
     public void Purchase()
     {
-        if (GameController.gameController.money < price)
+        if (GameController.gameController.money < price || !buyable)
             return;
 
         GameController.gameController.money -= price;
 
         if (!restockable)
+        {
+            text.text = soldOutText;
+            text.color = soldOutColor;
             buyable = false;
+        }
 
-        action();
+        Shop.shop.gameObject.SetActive(false);
+        buyEvent.Invoke();
     }
 }

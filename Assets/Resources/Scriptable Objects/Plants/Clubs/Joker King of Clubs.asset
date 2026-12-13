@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 75663523cae818633a129248ce54131d, type: 3}
-  m_Name: Joker King
+  m_Name: Joker King of Clubs
   m_EditorClassIdentifier: Assembly-CSharp::PlantSO
   plantData:
     number: 18

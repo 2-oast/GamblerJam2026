@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Diamond to Diamond
   m_EditorClassIdentifier: Assembly-CSharp::MutationSO
   size: {x: 1, y: 3}
-  chance: 1
+  chance: 0.6
   mutationPattern:
   - empty: 0
     target: 0
@@ -33,4 +33,5 @@ MonoBehaviour:
   function: 0
   outputShape: 1
   outputColor: 1
+  minNumber: 0
   outputNumber: 0
