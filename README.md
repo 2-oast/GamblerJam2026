@@ -1,1 +1,1 @@
-Entry for 2026 December MFJ Gambler's Jam
+Entry for 2026 December MFG Gambler's Jam
